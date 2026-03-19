@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import {
   AreaChart,
   Area,
@@ -17,14 +18,20 @@ interface ResponseChartProps {
 }
 
 export function ResponseChart({ heartbeats, label }: ResponseChartProps) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
+
   const data = heartbeats
     .slice(0, 50)
     .reverse()
     .map((hb) => ({
-      time: new Date(hb.time).toLocaleTimeString([], {
-        hour: "2-digit",
-        minute: "2-digit",
-      }),
+      time: mounted
+        ? new Date(hb.time).toLocaleTimeString([], {
+            hour: "2-digit",
+            minute: "2-digit",
+          })
+        : "",
       ping: hb.ping ?? 0,
       status: hb.status,
     }));

@@ -1,3 +1,6 @@
+"use client";
+
+import { useState, useEffect } from "react";
 import { CheckCircle2, AlertCircle } from "lucide-react";
 import { marked } from "marked";
 import type { Incident } from "@/lib/types";
@@ -17,11 +20,17 @@ export function DashboardHeader({
   lastUpdatedLabel,
   incidents,
 }: DashboardHeaderProps) {
-  const formattedTime = new Date(lastUpdated).toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-  });
+  const [formattedTime, setFormattedTime] = useState("");
+
+  useEffect(() => {
+    setFormattedTime(
+      new Date(lastUpdated).toLocaleTimeString([], {
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+      })
+    );
+  }, [lastUpdated]);
 
   return (
     <header className="space-y-4">

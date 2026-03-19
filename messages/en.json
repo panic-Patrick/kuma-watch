@@ -1,0 +1,53 @@
+{
+  "dashboard": {
+    "title": "Kuma Watch",
+    "subtitle": "Server & Website Status",
+    "allSystems": "All systems operational",
+    "someDown": "{count, plural, one {# system offline} other {# systems offline}}",
+    "lastUpdated": "Last updated",
+    "refresh": "Refresh",
+    "autoRefresh": "Auto-Refresh"
+  },
+  "monitor": {
+    "online": "Online",
+    "offline": "Offline",
+    "pending": "Pending",
+    "maintenance": "Maintenance",
+    "paused": "Paused",
+    "uptime": "Uptime",
+    "responseTime": "Response Time",
+    "lastCheck": "Last Check",
+    "history": "History",
+    "heartbeats": "Heartbeats",
+    "noData": "No data available",
+    "ms": "ms",
+    "details": "View Details",
+    "graphOnly24h": "Graph only available for 24h"
+  },
+  "group": {
+    "monitors": "{count, plural, one {# monitor} other {# monitors}}"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Failed to load data",
+    "retry": "Retry",
+    "noData": "No data available",
+    "back": "Back"
+  },
+  "locale": {
+    "de": "Deutsch",
+    "en": "English",
+    "switch": "Switch language"
+  },
+  "theme": {
+    "dark": "Dark mode",
+    "light": "Light mode",
+    "toggle": "Toggle theme"
+  },
+  "timeRange": {
+    "h24": "24h",
+    "d30": "30 days",
+    "d365": "1 year",
+    "label": "Time range"
+  }
+}
